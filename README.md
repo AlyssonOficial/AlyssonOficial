@@ -71,12 +71,12 @@ Atualmente, direciono meus estudos principalmente para o desenvolvimento de soft
 ## Projetos em destaque
 
 <div align="center">
-  <a href="https://github.com/AlyssonOficial/REPOSITORIO_1">
+  <a href="https://github.com/AlyssonOficial/portifolio">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlyssonOficial&repo=portifolio&theme=tokyonight&hide_border=true" />
   </a>
 
-  <a href="https://github.com/AlyssonOficial/REPOSITORIO_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlyssonOficial&repo=REPOSITORIO_2&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/AlyssonOficial/troll-ask">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlyssonOficial&repo=troll-ask&theme=tokyonight&hide_border=true" />
   </a>
 </div>
 
