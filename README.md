@@ -72,7 +72,7 @@ Atualmente, direciono meus estudos principalmente para o desenvolvimento de soft
 
 <div align="center">
   <a href="https://github.com/AlyssonOficial/REPOSITORIO_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlyssonOficial&repo=REPOSITORIO_1&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlyssonOficial&repo=portifolio&theme=tokyonight&hide_border=true" />
   </a>
 
   <a href="https://github.com/AlyssonOficial/REPOSITORIO_2">
